@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cb7ff"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ec2f6b"/>
+      <stop offset="0.55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect x="17" y="21" width="6" height="14" rx="2" fill="url(#bars)"/>
+  <rect x="25" y="14" width="6" height="21" rx="2" fill="url(#bars)"/>
+  <rect x="33" y="6" width="6" height="29" rx="2" fill="url(#bars)"/>
+  <circle cx="10.5" cy="24" r="4.5" fill="url(#coin)"/>
+  <path d="M5 30.5C9 42 29 45 39.5 31" stroke="url(#arrow)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M45 23.5L43.4 34 35.6 28.4Z" fill="url(#arrow)" stroke="url(#arrow)" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

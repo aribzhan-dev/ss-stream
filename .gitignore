@@ -1,20 +1,25 @@
+# Environment
+.env
+*.env
+!.env.example
+
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.so
-*.egg
+.venv/
+.pytest_cache/
+.ruff_cache/
 *.egg-info/
+
+# Node
+node_modules/
 dist/
-build/
-.eggs/
+*.tsbuildinfo
 
-
-*.env
-.env
-
-
-Pipfile
-Pipfile.lock
+# Editors and OS
 .DS_Store
 .idea/
+.vscode/
+
+
+.claude/
