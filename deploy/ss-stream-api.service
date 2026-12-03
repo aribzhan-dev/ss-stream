@@ -1,0 +1,13 @@
+[Unit]
+Description=SS Stream API
+After=network.target postgresql.service
+
+[Service]
+User=deploy
+WorkingDirectory=/srv/ss-stream/backend
+ExecStart=/srv/ss-stream/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8001 --workers 1 --proxy-headers
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

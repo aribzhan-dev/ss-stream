@@ -1,4 +1,4 @@
-import { Mail, Phone, Send } from 'lucide-react'
+import { Mail, Phone } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 import { LeadForm } from '@/features/leads/LeadForm'
@@ -8,7 +8,6 @@ import { COMPANY } from '@/shared/config'
 const CONTACTS = [
   { icon: Phone, label: COMPANY.phone, href: `tel:${COMPANY.phone.replace(/\s/g, '')}` },
   { icon: Mail, label: COMPANY.email, href: `mailto:${COMPANY.email}` },
-  { icon: Send, label: 'Telegram', href: COMPANY.telegram },
 ]
 
 interface ContactProps {
