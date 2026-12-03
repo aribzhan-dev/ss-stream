@@ -4,9 +4,10 @@ import { useTranslation } from 'react-i18next'
 import { LeadForm } from '@/features/leads/LeadForm'
 import type { PublicProduct } from '@/shared/api/types'
 import { COMPANY } from '@/shared/config'
+import { buildWhatsAppUrl } from '@/shared/lib/whatsapp'
 
 const CONTACTS = [
-  { icon: Phone, label: COMPANY.phone, href: `tel:${COMPANY.phone.replace(/\s/g, '')}` },
+  { icon: Phone, label: COMPANY.phone, href: buildWhatsAppUrl(COMPANY.phone, '') },
   { icon: Mail, label: COMPANY.email, href: `mailto:${COMPANY.email}` },
 ]
 
@@ -30,7 +31,11 @@ export function Contact({ products, selectedPlanId }: ContactProps) {
           <ul className="flex flex-col gap-3">
             {CONTACTS.map(({ icon: Icon, label, href }) => (
               <li key={href}>
-                <a href={href} className="flex items-center gap-3 font-medium hover:underline">
+                <a
+                  href={href}
+                  {...(href.startsWith('https:') && { target: '_blank', rel: 'noopener noreferrer' })}
+                  className="flex items-center gap-3 font-medium hover:underline"
+                >
                   <span className="grid size-10 place-items-center rounded-xl bg-white/15">
                     <Icon className="size-4" />
                   </span>
